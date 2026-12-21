@@ -1,16 +1,16 @@
 {
-  "_Box.BP9gGS5p.js": {
-    "file": "_astro/Box.BP9gGS5p.js",
+  "_Box.DF08N1qx.js": {
+    "file": "_astro/Box.DF08N1qx.js",
     "name": "Box",
     "imports": [
-      "_web.wOxBdm5J.js"
+      "_web.BK6mwnaw.js"
     ]
   },
-  "_reactivity.BfY1mpxV.js": {
-    "file": "_astro/reactivity.BfY1mpxV.js",
+  "_reactivity.BT-ReK7F.js": {
+    "file": "_astro/reactivity.BT-ReK7F.js",
     "name": "reactivity",
     "imports": [
-      "_web.wOxBdm5J.js",
+      "_web.BK6mwnaw.js",
       "_utils.BNY0v5yo.js"
     ]
   },
@@ -25,18 +25,18 @@
       "_rolldown-runtime.Dl_DZoUm.js"
     ]
   },
-  "_web.wOxBdm5J.js": {
-    "file": "_astro/web.wOxBdm5J.js",
+  "_web.BK6mwnaw.js": {
+    "file": "_astro/web.BK6mwnaw.js",
     "name": "web"
   },
   "common/components/ContactFormImpl.tsx": {
-    "file": "_astro/ContactFormImpl.vZJxN9qT.js",
+    "file": "_astro/ContactFormImpl.Wftpwr-r.js",
     "name": "ContactFormImpl",
     "src": "common/components/ContactFormImpl.tsx",
     "isEntry": true,
     "imports": [
-      "_web.wOxBdm5J.js",
-      "_Box.BP9gGS5p.js",
+      "_web.BK6mwnaw.js",
+      "_Box.DF08N1qx.js",
       "_utils.BNY0v5yo.js"
     ]
   },
@@ -53,35 +53,35 @@
     "isEntry": true
   },
   "common/registration/Registration.tsx": {
-    "file": "_astro/Registration.BWxPMWXd.js",
+    "file": "_astro/Registration.BYXDVVJh.js",
     "name": "Registration",
     "src": "common/registration/Registration.tsx",
     "isEntry": true,
     "imports": [
-      "_web.wOxBdm5J.js",
-      "_reactivity.BfY1mpxV.js",
+      "_web.BK6mwnaw.js",
+      "_reactivity.BT-ReK7F.js",
       "_utils.BNY0v5yo.js"
     ]
   },
   "node_modules/@astrojs/solid-js/dist/client.js": {
-    "file": "_astro/client.BqB9KUKi.js",
+    "file": "_astro/client.BBzZLp32.js",
     "name": "client",
     "src": "node_modules/@astrojs/solid-js/dist/client.js",
     "isEntry": true,
     "imports": [
-      "_web.wOxBdm5J.js"
+      "_web.BK6mwnaw.js"
     ]
   },
   "spieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx": {
-    "file": "_astro/MyRegistrationPage.BDcV-b4r.js",
+    "file": "_astro/MyRegistrationPage.BJEmGx--.js",
     "name": "MyRegistrationPage",
     "src": "spieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx",
     "isEntry": true,
     "imports": [
       "_rolldown-runtime.Dl_DZoUm.js",
-      "_web.wOxBdm5J.js",
-      "_Box.BP9gGS5p.js",
-      "_reactivity.BfY1mpxV.js",
+      "_web.BK6mwnaw.js",
+      "_Box.DF08N1qx.js",
+      "_reactivity.BT-ReK7F.js",
       "_utils.BNY0v5yo.js"
     ]
   }
