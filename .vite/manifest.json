@@ -1,88 +1,88 @@
 {
-  "_Box.DF08N1qx.js": {
-    "file": "_astro/Box.DF08N1qx.js",
+  "_Box.CoXE6Xk3.js": {
+    "file": "_astro/Box.CoXE6Xk3.js",
     "name": "Box",
     "imports": [
-      "_web.BK6mwnaw.js"
+      "_web.ZTxpAJ0l.js"
     ]
   },
-  "_reactivity.BT-ReK7F.js": {
-    "file": "_astro/reactivity.BT-ReK7F.js",
+  "_reactivity.D9EZDxMb.js": {
+    "file": "_astro/reactivity.D9EZDxMb.js",
     "name": "reactivity",
     "imports": [
-      "_web.BK6mwnaw.js",
-      "_utils.BNY0v5yo.js"
+      "_web.ZTxpAJ0l.js",
+      "_utils.BvIo-Cb0.js"
     ]
   },
   "_rolldown-runtime.Dl_DZoUm.js": {
     "file": "_astro/rolldown-runtime.Dl_DZoUm.js",
     "name": "rolldown-runtime"
   },
-  "_utils.BNY0v5yo.js": {
-    "file": "_astro/utils.BNY0v5yo.js",
+  "_utils.BvIo-Cb0.js": {
+    "file": "_astro/utils.BvIo-Cb0.js",
     "name": "utils",
     "imports": [
       "_rolldown-runtime.Dl_DZoUm.js"
     ]
   },
-  "_web.BK6mwnaw.js": {
-    "file": "_astro/web.BK6mwnaw.js",
+  "_web.ZTxpAJ0l.js": {
+    "file": "_astro/web.ZTxpAJ0l.js",
     "name": "web"
   },
   "common/components/ContactFormImpl.tsx": {
-    "file": "_astro/ContactFormImpl.Wftpwr-r.js",
+    "file": "_astro/ContactFormImpl.DOLpzpFl.js",
     "name": "ContactFormImpl",
     "src": "common/components/ContactFormImpl.tsx",
     "isEntry": true,
     "imports": [
-      "_web.BK6mwnaw.js",
-      "_Box.DF08N1qx.js",
-      "_utils.BNY0v5yo.js"
+      "_web.ZTxpAJ0l.js",
+      "_Box.CoXE6Xk3.js",
+      "_utils.BvIo-Cb0.js"
     ]
   },
   "common/layouts/BaseLayout.astro?astro&type=script&index=0&lang.ts": {
-    "file": "_astro/BaseLayout.astro_astro_type_script_index_0_lang.kL2Gs56q.js",
+    "file": "_astro/BaseLayout.astro_astro_type_script_index_0_lang.CFqUdCNH.js",
     "name": "BaseLayout.astro_astro_type_script_index_0_lang",
     "src": "common/layouts/BaseLayout.astro?astro&type=script&index=0&lang.ts",
     "isEntry": true
   },
   "common/layouts/BaseLayout.astro?astro&type=script&index=1&lang.ts": {
-    "file": "_astro/BaseLayout.astro_astro_type_script_index_1_lang.GK5ODW58.js",
+    "file": "_astro/BaseLayout.astro_astro_type_script_index_1_lang.B2RaA8tI.js",
     "name": "BaseLayout.astro_astro_type_script_index_1_lang",
     "src": "common/layouts/BaseLayout.astro?astro&type=script&index=1&lang.ts",
     "isEntry": true
   },
   "common/registration/Registration.tsx": {
-    "file": "_astro/Registration.BYXDVVJh.js",
+    "file": "_astro/Registration.db1Z9Dq5.js",
     "name": "Registration",
     "src": "common/registration/Registration.tsx",
     "isEntry": true,
     "imports": [
-      "_web.BK6mwnaw.js",
-      "_reactivity.BT-ReK7F.js",
-      "_utils.BNY0v5yo.js"
+      "_web.ZTxpAJ0l.js",
+      "_reactivity.D9EZDxMb.js",
+      "_utils.BvIo-Cb0.js"
     ]
   },
   "node_modules/@astrojs/solid-js/dist/client.js": {
-    "file": "_astro/client.BBzZLp32.js",
+    "file": "_astro/client.Djwgo1k1.js",
     "name": "client",
     "src": "node_modules/@astrojs/solid-js/dist/client.js",
     "isEntry": true,
     "imports": [
-      "_web.BK6mwnaw.js"
+      "_web.ZTxpAJ0l.js"
     ]
   },
   "spieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx": {
-    "file": "_astro/MyRegistrationPage.BJEmGx--.js",
+    "file": "_astro/MyRegistrationPage.ICEcNyVw.js",
     "name": "MyRegistrationPage",
     "src": "spieltage.ch/components/anmeldung/pages/MyRegistrationPage.tsx",
     "isEntry": true,
     "imports": [
       "_rolldown-runtime.Dl_DZoUm.js",
-      "_web.BK6mwnaw.js",
-      "_Box.DF08N1qx.js",
-      "_reactivity.BT-ReK7F.js",
-      "_utils.BNY0v5yo.js"
+      "_web.ZTxpAJ0l.js",
+      "_Box.CoXE6Xk3.js",
+      "_reactivity.D9EZDxMb.js",
+      "_utils.BvIo-Cb0.js"
     ]
   }
 }
